@@ -1,3 +1,11 @@
+### Aspects to cover in Security Testing:
+1. Confidentiality
+2. Integrity
+3. Availability
+4. Authentication
+5. Authorization
+6. Non repudiation 
+
 ### Security Testing Types:
 1. Static Testing
 1. Dynamic Test
