@@ -1,0 +1,25 @@
+### Security Testing Types:
+1. Static Testing
+1. Dynamic Test
+
+### Security Scanning Types:
+1. Passive
+1. Active
+
+### Applications Testing priority:
+1. Client Facing Web Applications
+2. Public API's
+
+### Security Testing Layers:
+1. Static code analysis
+1. Internal Security Testing
+1. External Security Testing
+
+### Security Test must focus based on:
+1. Functionality
+2. Technology Attributes and Known vulnerabilities
+ 
+1. Understanding the business context and use cases
+
+
+
