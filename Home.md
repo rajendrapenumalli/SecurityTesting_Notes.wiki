@@ -21,5 +21,9 @@
  
 1. Understanding the business context and use cases
 
+### Check Entry Points of Application:
+1. Web Interface
+2. API
+3. HTTP Request
 
 
