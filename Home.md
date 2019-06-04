@@ -8,7 +8,7 @@
 
 ### Applications Testing priority:
 1. Client Facing Web Applications
-2. Public API's
+1. Public API's
 
 ### Security Testing Layers:
 1. Static code analysis
