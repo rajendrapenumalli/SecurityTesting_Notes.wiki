@@ -1,3 +1,7 @@
+### Prerequisites for API Testing:
+
+
+
 The API Days conference has published a video of Isabelle Mauny's "Five API Security Rules" talk:
 1. Know your APIs and their risks. 
 1. Validate and sanitize inputs. 
