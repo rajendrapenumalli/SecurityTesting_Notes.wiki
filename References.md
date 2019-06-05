@@ -3,3 +3,4 @@
 * https://github.com/rajendrapenumalli/Practical-Security-Automation-and-Testing
 * https://github.com/zaproxy/zaproxy/wiki/Downloads 
 * https://github.com/yosriady/api-development-tools
+* https://github.com/fuzzdb-project/fuzzdb
