@@ -7,5 +7,7 @@ The essential premise of API testing is simple, but its implementation can be ha
 1. Any input that is null (empty), when a null is unacceptable, must be rejected
 1. Inputs of an incorrect size must be rejected
 
+### Tests Conducted API Security:
+
 
 Source: https://smartbear.com/solutions/api-security-testing/
