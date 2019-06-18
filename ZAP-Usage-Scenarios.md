@@ -46,5 +46,10 @@ Star ZAP From Command Line
 	Scan Policy:	Componenet Spefic       Created from GUI and Exported
 
 Need to check max threads (Active Scanning become much faster)
+
+http://localhost:8080/UI/ascan/action/scan/ -- API to run active scan on specific URL
+http://localhost:8080/UI/ascan/view/status/ -- API to get status of Active scan
+http://localhost:8080/UI/ascan/view/scanProgress/ -- API for scan progress
+
 ```
 
