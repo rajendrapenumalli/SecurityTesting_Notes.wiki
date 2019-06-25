@@ -1,10 +1,16 @@
-### Aspects to cover in Security Testing:
-1. Confidentiality
-2. Integrity
-3. Availability
-4. Authentication
-5. Authorization
-6. Non repudiation 
+### Principles of Security Testing:
+1. Authentication:  The system should validate that the data used by the system is genuine.
+2. Authorization:   Specific users should only be given access to authorized functions.
+3. Confidentiality: Data inside the system should be secured from theft.
+4. Integrity:       The application data is not altered in the course of time.
+5. Non-repudiation: Once data is sent or received, the sender or receiver of the information cannot deny it.
+
+### Need security testing?
+1. To gain customer trust
+1. To avoid revenue impact
+1. To avoid website downtime
+1. To reduce cost by securing the application against future attacks
+
 
 ### Security Testing Types:
 1. Static Testing
@@ -31,7 +37,7 @@
 
 ### Check Entry Points of Application:
 1. Web Interface
-2. API
+2. API (REST & SOAP)
 3. HTTP Request
 
 
