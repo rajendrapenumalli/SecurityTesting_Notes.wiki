@@ -13,3 +13,6 @@ The following is a list of the attributes that can be set for each cookie and wh
 
 * secure - this attribute tells the browser to only send the cookie if the request is being sent over HTTPS.
 * HttpOnly - this attribute is used to help prevent attacks such as cross-site scripting, since it does not allow the cookie to be accessed via JavaScript.
+
+Referennces:
+https://blog.risingstack.com/node-js-security-checklist/
