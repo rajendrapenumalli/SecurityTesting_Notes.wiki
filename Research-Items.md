@@ -6,6 +6,7 @@
 * Understanding attackers,attacking vectors,critical systems that attacker target,how to prevent those attacks
 * Eliminate False positives based on context and gather more data about attackers and attack vectors
 * Infusing security in each phase of development and enforcing Security compliance standards(PCI DSS,SOX2,HIPAA, SHIELD,CCPA,GDPR..etc) 
+* Integrate tools to achieve the benefits of a multi-pronged approach
 
 
 
