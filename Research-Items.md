@@ -2,7 +2,10 @@
 ###  1. DevSecOps
 
 #### Process for Implementing Automating security testing (DevOps Life Cycle)
-* Performing static and dynamic testing
+* Performing static and dynamic testing and replace it with IAST and RASP for real-time automated testing
+* Understanding attackers,attacking vectors,critical systems that attacker target,how to prevent those attacks
+* Eliminate False positives based on context and gather more data about attackers and attack vectors
+* Infusing security in each phase of development and enforcing Security compliance standards(PCI DSS,SOX2,HIPAA, SHIELD,CCPA,GDPR..etc) 
 
 
 
