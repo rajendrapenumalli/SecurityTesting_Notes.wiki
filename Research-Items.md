@@ -3,7 +3,7 @@
 
 #### Process for Implementing Automating security testing (DevOps Life Cycle)
 * Performing static and dynamic testing
-? - TechBeacon
+
 
 
 ### Key Terminologies:
