@@ -5,3 +5,4 @@
 * https://github.com/yosriady/api-development-tools
 * https://github.com/fuzzdb-project/fuzzdb
 * https://github.com/BBVA/apicheck
+* https://danielmiessler.com/study/infosec_interview_questions/
