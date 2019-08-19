@@ -40,4 +40,6 @@
 2. API (REST & SOAP)
 3. HTTP Request
 
-
+#### Top references:
+* https://danielmiessler.com/study/
+* https://github.com/danielmiessler
