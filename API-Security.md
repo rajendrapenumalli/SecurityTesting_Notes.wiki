@@ -10,4 +10,5 @@ The essential premise of API testing is simple, but its implementation can be ha
 ### Tests Conducted API Security:
 
 
-Source: https://smartbear.com/solutions/api-security-testing/
+* Source: https://smartbear.com/solutions/api-security-testing/
+* https://stackoverflow.com/questions/51706298/owasp-zap-testing-rest-api?rq=1
