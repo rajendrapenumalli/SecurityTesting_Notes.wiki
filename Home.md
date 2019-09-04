@@ -44,3 +44,4 @@
 * https://danielmiessler.com/study/
 * https://github.com/danielmiessler
 * https://danielmiessler.com/projects/webappsec_testing_resources/
+* https://devopsinstitute.com/certifications/devsecops-engineering-dsoe/
