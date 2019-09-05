@@ -45,3 +45,4 @@
 * https://github.com/danielmiessler
 * https://danielmiessler.com/projects/webappsec_testing_resources/
 * https://devopsinstitute.com/certifications/devsecops-engineering-dsoe/
+* https://training.coveros.com/training/course/security-testing-test-professionals
