@@ -9,6 +9,11 @@
 * \Q	Nothing, but quotes all characters until \E
 * \E	Nothing, but ends quoting started by \Q
 
+### Example
+```
+\Qhttp://demo.testfire.net\logout.aspx\E
+\Qhttp://demo.testfire.net\E
+```
 
 ### References
 https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html
