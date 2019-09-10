@@ -1,3 +1,4 @@
+* https://security.secure.force.com/security/tools/webapp/zapbrowsersetup
 * https://github.com/tanprathan/OWASP-Testing-Checklist
 * https://github.com/rajendrapenumalli/API-Security-Checklist
 * https://github.com/rajendrapenumalli/Practical-Security-Automation-and-Testing
