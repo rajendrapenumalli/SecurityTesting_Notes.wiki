@@ -1,3 +1,4 @@
+```
 zap-x.sh
         -daemon \
         "-host", "0.0.0.0",
@@ -11,3 +12,4 @@ zap-x.sh
         "-config", "api.addrs.addr.regex=true",
         "-config", "scanner.attackOnStart=true",
         "-config", "view.mode=attack"
+```
