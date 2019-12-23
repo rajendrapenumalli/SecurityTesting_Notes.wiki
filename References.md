@@ -13,5 +13,5 @@
 * https://github.com/docker/docker-bench-security
 * https://blog.docker.com/2015/05/understanding-docker-security-and-best-practices/
 
-#### References:
+#### Training Course References:
 * https://training.coveros.com/training/course/security-testing-test-professionals
