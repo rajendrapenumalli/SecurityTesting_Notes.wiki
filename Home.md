@@ -11,10 +11,14 @@
 1. To avoid website downtime
 1. To reduce cost by securing the application against future attacks
 
-
 ### Security Testing Types:
-1. Static Testing
-1. Dynamic Test
+1. Static Testing (Continuous Static Testing)
+1. Dynamic Testing   (Continuous Dynamic Testing)
+1. Interactive Application Security Testing
+1. Continuous Secret Scanning
+1. Continuous Library Security Testing
+1. Continuous Container Security
+1. Continuous Library Security Testing
 
 ### Security Scanning Types:
 1. Passive
