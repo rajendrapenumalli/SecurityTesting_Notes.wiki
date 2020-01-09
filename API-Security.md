@@ -8,7 +8,6 @@ The essential premise of API testing is simple, but its implementation can be ha
 1. Inputs of an incorrect size must be rejected
 
 ### Tests Conducted API Security:
-
-
+* https://github.com/shieldfy/API-Security-Checklist
 * Source: https://smartbear.com/solutions/api-security-testing/
 * https://stackoverflow.com/questions/51706298/owasp-zap-testing-rest-api?rq=1
