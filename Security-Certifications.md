@@ -6,3 +6,7 @@
 * FedRAMP	: Federal Risk and Authorization Management Program
 * HIPPA	: Health Insurance Portability and Accountability Act *
  
+### Common Vulnerability Enumeration DB's
+* CVE   : Common Vulnerabilities and Exposures
+* MITRE : MIT Research Establishment
+* NIST  :
