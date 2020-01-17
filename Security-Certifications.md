@@ -12,7 +12,7 @@
 * NIST  :
 
 ### Implementing Security @
-* Sourc Code level , static code analysis
+* Source Code level , static code analysis
 * Checking Dependent libraries against CVE DB's
 * OS Level
 * Docker Container Security 
