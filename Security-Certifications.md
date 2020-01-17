@@ -10,3 +10,11 @@
 * CVE   : Common Vulnerabilities and Exposures
 * MITRE : MIT Research Establishment
 * NIST  :
+
+### Implementing Security @
+* Sourc Code level , static code analysis
+* Checking Dependent libraries against CVE DB's
+* OS Level
+* Platform Level (on Cloud and On Premise Servers)
+
+
