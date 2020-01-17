@@ -1,0 +1,6 @@
+### Security Certifications
+* FISMA	: Federal Information Security Management Act
+* PCI-DSS	: Payment Card Industry Data Security Standard
+* SOC-1 	: System and Organization Controls 
+* FedRAMP	: Federal Risk and Authorization Management Program
+* HIPPA	: Health Insurance Portability and Accountability Act * 
