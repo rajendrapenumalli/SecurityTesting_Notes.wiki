@@ -44,6 +44,9 @@
 2. API (REST & SOAP)
 3. HTTP Request
 
+#### ZAP Proxy Notes:
+* https://www.alldaydevops.com/zap-in-ten
+
 ### Health Care Applications: Security
 * https://www.impactqa.com/how-is-security-testing-important-in-healthcare-applications
 
