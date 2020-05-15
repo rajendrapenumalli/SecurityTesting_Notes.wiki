@@ -44,6 +44,9 @@
 2. API (REST & SOAP)
 3. HTTP Request
 
+### Health Care Applications: Security
+* https://www.impactqa.com/how-is-security-testing-important-in-healthcare-applications
+
 #### Top references:
 * https://danielmiessler.com/study/
 * https://github.com/danielmiessler
